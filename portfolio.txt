@@ -1,0 +1,7 @@
+Stock Portfolio Summary
+-----------------------
+AAPL - Quantity: 5 - Price: $180 - Investment: $900
+TSLA - Quantity: 2 - Price: $250 - Investment: $500
+GOOGL - Quantity: 3 - Price: $150 - Investment: $450
+-----------------------
+Total Investment: $1850
